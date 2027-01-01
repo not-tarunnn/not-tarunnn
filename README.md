@@ -2,7 +2,7 @@
 - 👀 I’m interested in biological computation
 - 🌱 I’m currently learning nothing at all
 - 💞️ I’m looking to collaborate on self programmable AI
-- 📫 How to reach me instagram - @not.tarunnnn
+- 📫 How to reach me instagram - tarunkumar26@iitk.ac.in
 - 😄 Pronouns: He/Him
 - ⚡ Fun fact: I am cooked fr !
 
